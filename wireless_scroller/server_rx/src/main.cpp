@@ -38,6 +38,6 @@ void loop() {
       if (len > 0) {
         pkt[len] = 0;
       }
-      Serial.printf("UDP packet received: %s\r\n", pkt);
+      Serial.printf("UDP packet received: %s", pkt);
     }
 }
